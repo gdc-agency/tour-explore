@@ -12,7 +12,7 @@ const HeroBanner2 = () => {
 
     return (
 <section className="hero-section-2">
-            <div className="hero-2 bg-cover" data-background="/assets/img/hero/hero2.jpg">
+            <div className="hero-2 bg-cover" data-background="/assets/img/hero/02.png">
                 <div className="container custom-container-3">
                     <div className="row">
                         <div className="col-lg-6">

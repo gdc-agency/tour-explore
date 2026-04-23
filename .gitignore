@@ -19,6 +19,7 @@ yarn-error.log*
 dist/
 build/
 out/
+.next/
 
 # OS files
 .DS_Store
